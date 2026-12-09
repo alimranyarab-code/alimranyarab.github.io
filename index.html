@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101024">
+<title>Insta Grow Pro — Organic Instagram Growth Tools</title>
+<style>
+:root{--bg:#0b1020;--panel:#141b31;--panel2:#1b2440;--text:#f5f7ff;--muted:#aab3cc;--pink:#ff4fa3;--purple:#8b5cf6;--line:#2b3657;--green:#50d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#312052 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{display:flex;gap:10px;align-items:center;font-weight:850;letter-spacing:.3px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--purple));display:grid;place-items:center;font-size:21px}.tag{font-size:12px;color:#a8f1d4;border:1px solid #286c5c;padding:4px 9px;border-radius:99px}
+.hero{padding:52px 0 34px;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center}.eyebrow{color:#ff9bc9;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.04;margin:12px 0}.grad{background:linear-gradient(90deg,#ff73b7,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);max-width:650px}.hero-card,.card{background:linear-gradient(160deg,#1b2440,#12182c);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 16px 50px #0003}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.stat{background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:12px}.stat b{display:block;font-size:20px}.stat small{color:var(--muted)}
+section{padding:24px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card h3{margin:8px 0 4px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}.ico{font-size:25px}.field{width:100%;background:#0c1326;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px;font:inherit;outline:none}.field:focus{border-color:#a78bfa}textarea.field{min-height:82px;resize:vertical}select.field{margin-bottom:10px}
+.btn{border:0;border-radius:12px;padding:11px 15px;color:white;font-weight:750;background:linear-gradient(100deg,var(--pink),var(--purple));cursor:pointer}.btn.secondary{background:#283354;border:1px solid #3b496e}.btn:focus-visible{outline:2px solid white;outline-offset:3px}.result{margin-top:12px;padding:12px;border-radius:12px;background:#0c1326;border:1px solid var(--line);color:#e8eaff;white-space:pre-wrap;min-height:42px;font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tip{padding:17px;background:#ffffff08;border:1px solid var(--line);border-radius:16px}.tip b{display:block;margin-bottom:5px}.tip span{font-size:14px;color:var(--muted)}
+footer{padding:35px 0 50px;color:var(--muted);font-size:13px;text-align:center}.notice{font-size:12px;color:var(--muted);margin-top:15px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:30px}.tools{grid-template-columns:repeat(2,1fr)}.tips{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.tools,.two,.tips{grid-template-columns:1fr}.top{padding:16px 0}.hero h1{font-size:42px}.section-head{display:block}.statrow{gap:6px}.stat{padding:9px}.stat b{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><div class="brand"><div class="logo">✦</div><span>INSTA GROW PRO</span></div><span class="tag">FREE CREATOR TOOLS</span></header>
+<main class="wrap">
+<section class="hero">
+ <div><div class="eyebrow">Create • Connect • Grow</div><h1>Grow smarter.<br><span class="grad">Create better.</span></h1>
+ <p class="lead">Simple, free tools to plan Instagram content, write stronger captions, discover relevant hashtags and improve your Reels. Build real engagement with real people.</p>
+ <div class="statrow"><div class="stat"><b>06</b><small>Creator tools</small></div><div class="stat"><b>₹0</b><small>To use this site</small></div><div class="stat"><b>100%</b><small>Organic focus</small></div></div></div>
+ <div class="hero-card"><div class="eyebrow">Your creator toolkit</div><h2>Make every post count.</h2><p class="lead">Start with an idea, shape it into a post, then learn from what your audience responds to.</p><div style="font-size:48px;margin-top:14px">📱 ✨ 🎬</div><p class="notice">No Instagram login required. Never enter your password into third-party growth sites.</p></div>
+</section>
+<section><div class="section-head"><div><h2>Free creator tools</h2><p>Choose a tool and generate ideas instantly in your browser.</p></div></div>
+<div class="tools">
+ <article class="card"><div class="ico">✍️</div><h3>Caption ideas</h3><p>Generate a caption starter for your next post.</p><select id="captionTone" class="field"><option>Confident</option><option>Funny</option><option>Inspirational</option><option>Minimal</option></select><input id="captionTopic" class="field" placeholder="Post topic (e.g. video editing)"><button class="btn" onclick="caption()">Generate caption</button><div id="captionOut" class="result" aria-live="polite">Your caption will appear here.</div><button class="btn secondary" onclick="copyText('captionOut')">Copy caption</button></article>
+ <article class="card"><div class="ico">#️⃣</div><h3>Hashtag ideas</h3><p>Get starter hashtags related to your content topic.</p><input id="hashTopic" class="field" placeholder="Topic (e.g. photography)"><button class="btn" onclick="hashtags()">Generate hashtags</button><div id="hashOut" class="result" aria-live="polite">Your hashtag ideas will appear here.</div><button class="btn secondary" onclick="copyText('hashOut')">Copy hashtags</button></article>
+ <article class="card"><div class="ico">🎬</div><h3>Reel idea generator</h3><p>Find a simple format for your next short video.</p><select id="reelNiche" class="field"><option>Video editing</option><option>Study life</option><option>Food</option><option>Travel</option><option>Fashion</option><option>Fitness</option><option>Photography</option></select><button class="btn" onclick="reel()">Generate Reel idea</button><div id="reelOut" class="result" aria-live="polite">Your Reel idea will appear here.</div></article>
+ <article class="card"><div class="ico">💬</div><h3>Comment starters</h3><p>Write thoughtful comments that start real conversations.</p><input id="commentTopic" class="field" placeholder="Post topic"><button class="btn" onclick="comments()">Generate comments</button><div id="commentOut" class="result" aria-live="polite">Comment starters will appear here.</div><button class="btn secondary" onclick="copyText('commentOut')">Copy comments</button></article>
+ <article class="card"><div class="ico">💡</div><h3>Hook generator</h3><p>Try a stronger opening line for your Reel.</p><input id="hookTopic" class="field" placeholder="What is your video about?"><button class="btn" onclick="hooks()">Generate hooks</button><div id="hookOut" class="result" aria-live="polite">Your hooks will appear here.</div><button class="btn secondary" onclick="copyText('hookOut')">Copy hooks</button></article>
+ <article class="card"><div class="ico">🗓️</div><h3>Weekly content planner</h3><p>Build a balanced plan for the next seven days.</p><select id="planGoal" class="field"><option>Grow my editing page</option><option>Share educational content</option><option>Show my creative work</option><option>Build a personal brand</option></select><button class="btn" onclick="planner()">Create weekly plan</button><div id="planOut" class="result" aria-live="polite">Your weekly plan will appear here.</div><button class="btn secondary" onclick="copyText('planOut')">Copy plan</button></article>
+</div></section>
+<section><div class="section-head"><div><h2>Real growth basics</h2><p>Useful habits beat shortcuts and fake engagement.</p></div></div><div class="tips">
+ <div class="tip"><b>🎯 Be specific</b><span>Make content for a clear audience and give each post one useful idea.</span></div>
+ <div class="tip"><b>⏱️ Earn attention</b><span>Open Reels with a clear hook and remove slow, unnecessary parts.</span></div>
+ <div class="tip"><b>🤝 Build community</b><span>Reply thoughtfully to genuine comments and interact with creators in your niche.</span></div>
+ <div class="tip"><b>📊 Review insights</b><span>Look at watch time, shares, saves and audience response to learn what works.</span></div>
+ <div class="tip"><b>🧪 Experiment</b><span>Test different topics and formats; compare results over several posts.</span></div>
+ <div class="tip"><b>🔒 Stay secure</b><span>Never share your Instagram password or use services promising guaranteed followers.</span></div>
+</div></section>
+</main>
+<footer class="wrap">INSTA GROW PRO · Independent creator toolkit<br><span class="notice">Not affiliated with or endorsed by Instagram or Meta. This site does not provide or guarantee likes, followers or views.</span></footer>
+<script>
+const $=id=>document.getElementById(id);
+function put(id,text){$(id).textContent=text}
+function topic(id){return $(id).value.trim()||"your next post"}
+function caption(){let t=topic("captionTopic"),tone=$("captionTone").value;let starts={Confident:`Here's what I've learned about ${t}:`,Funny:`POV: you thought ${t} would be easy 😂`,Inspirational:`Small steps make a big difference in ${t}.`,Minimal:`A little moment of ${t}.`};put("captionOut",starts[tone]+"\n\nWhat do you think? Share your thoughts below. ✨\n\n#Create #Share #KeepGrowing")}
+function hashtags(){let t=topic("hashTopic").toLowerCase().replace(/[^a-z0-9 ]/g,"").trim().split(/\s+/).filter(Boolean).join("");let tags=["#"+t,"#"+t+"community","#"+t+"creator","#learn"+t,"#creativeprocess","#contentcreator","#reelsideas","#creatordaily","#shareyourwork","#growtogether"];put("hashOut",tags.join(" "))}
+function reel(){let n=$("reelNiche").value;let ideas=[`Before & after: show your ${n.toLowerCase()} process from start to finish.`,`3 things beginners should know about ${n.toLowerCase()}.`,`A quick behind-the-scenes look at how you create ${n.toLowerCase()} content.`,`Common mistake vs. a better way in ${n.toLowerCase()}.`,`Answer one question your audience often asks about ${n.toLowerCase()}.`];put("reelOut",ideas[Math.floor(Math.random()*ideas.length)])}
+function comments(){let t=topic("commentTopic");put("commentOut",`1. What was your favourite part of this ${t} post?\n2. How did you come up with this idea?\n3. What would you like to see next about ${t}?\n4. This is a useful perspective — thanks for sharing!\n5. Which part took the most work?`)}
+function hooks(){let t=topic("hookTopic");put("hookOut",`1. Stop scrolling if you want to learn about ${t}.\n2. I wish I knew this before starting ${t}.\n3. Here's a simple way to improve your ${t}.\n4. Three quick lessons from working on ${t}.\n5. Watch how this ${t} idea comes together.`)}
+function planner(){let g=$("planGoal").value;put("planOut",`MON — Share a helpful tip for: ${g}.\nTUE — Post a short behind-the-scenes Reel.\nWED — Share a carousel with 3 useful steps.\nTHU — Ask your audience a genuine question.\nFRI — Share a project, result or learning.\nSAT — Post a fun trend adapted to your niche.\nSUN — Review Insights and plan next week.\n\nAdjust the plan to your schedule and audience.`)}
+function copyText(id){let text=$(id).textContent;if(!text||text.includes("will appear here"))return;navigator.clipboard?.writeText(text).then(()=>alert("Copied!")).catch(()=>alert("Please select and copy the text."))}
+</script>
+</body></html>
